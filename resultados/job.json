@@ -1,0 +1,84 @@
+{
+  "job_id": "dcosmcu3bgfs73e0ij2g",
+  "backend": "ibm_kingston",
+  "circuitos": [
+    "ZZZ",
+    "XXX",
+    "XYY",
+    "YXY",
+    "YYX",
+    "ZZZ_nao_adaptado"
+  ],
+  "shots": 4096,
+  "enviado": "2026-12-27T23:36:41",
+  "transpile": {
+    "ZZZ": {
+      "portas CZ": 2,
+      "SX + X": 5,
+      "RZ": 10,
+      "profundidade": 9,
+      "profundidade CZ": 2
+    },
+    "XXX": {
+      "portas CZ": 2,
+      "SX + X": 8,
+      "RZ": 16,
+      "profundidade": 12,
+      "profundidade CZ": 2
+    },
+    "XYY": {
+      "portas CZ": 2,
+      "SX + X": 8,
+      "RZ": 14,
+      "profundidade": 12,
+      "profundidade CZ": 2
+    },
+    "YXY": {
+      "portas CZ": 2,
+      "SX + X": 8,
+      "RZ": 14,
+      "profundidade": 12,
+      "profundidade CZ": 2
+    },
+    "YYX": {
+      "portas CZ": 2,
+      "SX + X": 8,
+      "RZ": 14,
+      "profundidade": 12,
+      "profundidade CZ": 2
+    },
+    "ZZZ_nao_adaptado": {
+      "portas CZ": 5,
+      "SX + X": 10,
+      "RZ": 10,
+      "profundidade": 17,
+      "profundidade CZ": 5
+    }
+  },
+  "calibracao": {
+    "leitura": {
+      "109": 0.0037841796875,
+      "118": 0.00439453125,
+      "129": 0.005859375
+    },
+    "sx": {
+      "109": 0.000193078976576972,
+      "118": 0.00027031173517182855,
+      "129": 0.00027140014321390356
+    },
+    "cz": {
+      "109-118": 0.0022534652630543384,
+      "118-129": 0.0012531096831463473
+    },
+    "T1_us": {
+      "109": 150.92696824475152,
+      "118": 216.98384700458067,
+      "129": 246.45031032941148
+    },
+    "T2_us": {
+      "109": 152.82264532863226,
+      "118": 150.69683719365705,
+      "129": 143.8281866792079
+    }
+  }
+}
